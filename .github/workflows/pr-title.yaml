@@ -52,7 +52,7 @@ jobs:
       # Without it that pull request fails this check and cannot merge. Note
       # the list below is a literal block: every line is a type, so a comment
       # inside it would be read as one.
-      - uses: amannn/action-semantic-pull-request@2252a14e810aa9b85c2d560bd7070c802206ecf6 # v6.1.2
+      - uses: amannn/action-semantic-pull-request@c5e23b7e584519ee15caa684cf60d056aa9f035f # v6.1.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
