@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2.4 (2027-01-01)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Build and Dependencies
+* build: update module sigs.k8s.io/controller-runtime to v0.25.3 by @renovate[bot] in https://github.com/jimmidyson/kcp-cluster-api/pull/170
+* build: update docs site npm by @renovate[bot] in https://github.com/jimmidyson/kcp-cluster-api/pull/173
+* build: update github actions by @renovate[bot] in https://github.com/jimmidyson/kcp-cluster-api/pull/172
+* build: update go modules (minor and patch) by @renovate[bot] in https://github.com/jimmidyson/kcp-cluster-api/pull/174
+* build: update docs site npm by @renovate[bot] in https://github.com/jimmidyson/kcp-cluster-api/pull/177
+* build: update github actions by @renovate[bot] in https://github.com/jimmidyson/kcp-cluster-api/pull/178
+
+
+**Full Changelog**: https://github.com/jimmidyson/kcp-cluster-api/compare/v0.2.3...v0.2.4
+
 ## 0.2.3 (2026-11-23)
 
 <!-- Release notes generated using configuration in .github/release.yml at main -->
